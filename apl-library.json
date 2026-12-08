@@ -1,0 +1,20 @@
+{
+  "name": "langchain_perplexity",
+  "package": "langchain-perplexity",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_perplexity — مكتبة langchain_perplexity للغة APL للغة APL",
+  "description": "مكتبة langchain_perplexity للغة APL. كلمات عربية للغة APL تلف حزمة langchain_perplexity.",
+  "entry": "langchain_perplexity_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-perplexity"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_perplexity"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_perplexity"
+}
