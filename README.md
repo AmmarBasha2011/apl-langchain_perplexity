@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langchain_perplexity للغة APL
 
 مكتبة langchain_perplexity للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_perplexity`.
